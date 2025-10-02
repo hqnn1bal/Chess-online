@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.10)
+project(chess-online)
+
+set(CMAKE_CXX_STANDARD 17)
+
+include_directories(core)
+
+add_library(chess-online Game.cpp Board.cpp Cell.cpp figures/Pawn.cpp figures/Queen.cpp figures/King.cpp figures/Night.cpp figures/Bishop.cpp figures/Rook.cpp)
+
+target_include_directories(chess-online PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
